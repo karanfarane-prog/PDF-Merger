@@ -26,7 +26,7 @@ A simple desktop application built using Python and Tkinter to merge multiple PD
 
 <img width="800" height="450" alt="Screenshot 2026-07-21 121356" src="https://github.com/user-attachments/assets/61b25bcf-cd76-4780-824d-29ff9b0ec099" />
 
-<img width="800" height="450" alt="Screenshot 2026-07-21 121444" src="https://github.com/user-attachments/assets/24de3407-3724-4c2b-86ab-b9e18452a67a" />
+<img width="1600" height="350" alt="Screenshot 2026-07-21 121444" src="https://github.com/user-attachments/assets/24de3407-3724-4c2b-86ab-b9e18452a67a" />
 
 
 
