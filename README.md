@@ -31,5 +31,4 @@ python pdf_merger.py
 Go to the Releases section to download the Windows executable (.exe).
 
 ## 👨‍💻 Author
-
-Your Name
+Karan Farne
